@@ -8,7 +8,7 @@ public static class VeterinariaDb
     [
         new Mascota
         {
-            Id = 1,
+            Uuid = Guid.Parse("a1111111-1111-4111-8111-111111111111"),
             Nombre = "Max",
             Especie = "Perro",
             Raza = "Labrador",
@@ -19,7 +19,7 @@ public static class VeterinariaDb
         },
         new Mascota
         {
-            Id = 2,
+            Uuid = Guid.Parse("b2222222-2222-4222-8222-222222222222"),
             Nombre = "Luna",
             Especie = "Gato",
             Raza = "Siamés",

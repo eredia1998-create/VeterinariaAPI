@@ -2,7 +2,7 @@ namespace VeterinariaAPI.Models;
 
 public class Mascota
 {
-    public int Id { get; set; }
+    public Guid Uuid { get; set; } = Guid.NewGuid();
 
     public string Nombre { get; set; } = string.Empty;
 
@@ -18,3 +18,4 @@ public class Mascota
 
     public string TelefonoPropietario { get; set; } = string.Empty;
 }
+
